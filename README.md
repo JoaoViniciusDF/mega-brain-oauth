@@ -16,8 +16,8 @@ One of those connections is a local MCP server ([workspace-mcp](https://github.c
 ## Scope and safeguards
 
 - Single user: the only account that signs in is mine.
-- Gmail access is limited at the OAuth scope level to reading, labeling and **drafting**. Sending email is not possible; I review and send drafts myself.
-- Drive file sharing tools are disabled.
+- Gmail: the agent can read, label and **draft**. The MCP server runs with its send-email tool disabled, so the agent has no function to send email; I review and send drafts myself.
+- Google Drive: the file sharing tools are disabled.
 - Tokens and client secrets stay on my machine and are never committed to any repository.
 
 ## Contents
